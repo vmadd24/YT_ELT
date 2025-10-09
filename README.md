@@ -6,10 +6,6 @@
   <img width="500" height="400" src="images/project_architecture.png">
 </p>
 
-## **Motivation** 
-
-The aim of this project is to get familiar with data engineering tools such as Python, Docker & Airflow to produce an ELT data pipeline. To make the pipeline more robust, best practices of unit & data quality testing and continuous integration/continuous deployment (CI-CD) are also implemented.
-
 ## **Dataset** 
 
 As a data source, the Youtube API is used. The data of this project is pulled from a popular channel - 'MrBeast'.
